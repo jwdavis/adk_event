@@ -13,16 +13,15 @@ from google.genai import types
 load_dotenv()
 
 project_id = os.getenv("GOOGLE_CLOUD_PROJECT")
-client = genai.Client(vertexai=True,
-    project=project_id,
-    location=os.getenv("GOOGLE_CLOUD_LOCATION")
+client = genai.Client(
+    vertexai=True, project=project_id, location=os.getenv("GOOGLE_CLOUD_LOCATION")
 )
 
 
 # Tools
 
-def generate_image(
-    prompt: str) -> dict[str, str]:
+
+def generate_image(prompt: str) -> dict[str, str]:
     """Generate an illustration or diagram to support text.
 
     Args:
@@ -32,7 +31,7 @@ def generate_image(
         dict[str, str]: {"generation_response": "RESPONSE"}
     """
 
-    bucket_name = f"gs://{project_id}-bucket"
+    bucket_name = f"gs://{project_id}"
 
     generation_response = client.models.generate_images(
         model=os.getenv("IMAGE_MODEL"),
@@ -43,11 +42,19 @@ def generate_image(
             negative_prompt="text",
             safety_filter_level="BLOCK_MEDIUM_AND_ABOVE",
             person_generation="ALLOW_ADULT",
-            output_gcs_uri=bucket_name
+            output_gcs_uri=bucket_name,
         ),
     )
-    blob_name = "/".join(generation_response.generated_images[0].image.gcs_uri.split("/")[-2:])
-    url = "https://storage.cloud.google.com/" + bucket_name.split("/")[-1] + "/" + blob_name + "?authuser=1"
+    blob_name = "/".join(
+        generation_response.generated_images[0].image.gcs_uri.split("/")[-2:]
+    )
+    url = (
+        "https://storage.cloud.google.com/"
+        + bucket_name.split("/")[-1]
+        + "/"
+        + blob_name
+        + "?authuser=1"
+    )
     return {"image_url": url}
 
 
@@ -63,7 +70,7 @@ root_agent = Agent(
     You will receive a block of text, it is your job to write
     a prompt that will express the ideas of this text.
 
-    You always emphasize that there should be no text in the image.
+    **You always emphasize in the prompt that there should be no text in the image.**
     You prefer a flat, geometric, corporate memphis diagrammatic style of art.
     Your brand palette is purple (#BF40BF), green (#DAF7A6), and sunset colors.
     Consider a clever or charming approach with specific details.
@@ -76,5 +83,5 @@ root_agent = Agent(
         - the text of the prompt you used
         - the generated image URL returned by your tool
     """,
-    tools=[generate_image]
+    tools=[generate_image],
 )

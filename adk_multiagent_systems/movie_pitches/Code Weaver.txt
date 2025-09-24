@@ -1,0 +1,24 @@
+Logline: A brilliant mathematician, stifled by societal expectations and her father's infamous legacy, defies the limitations of her era to envision a future where machines can do more than just calculate, becoming the world's first computer programmer.
+
+Three-Act Plot Outline:
+
+Act 1: The Burden of Genius
+*   Young Ada, a precocious child with a keen mind for mathematics, is introduced, constantly overshadowed by the scandalous legacy of her father, Lord Byron.
+*   Her mother, Lady Byron, actively pushes her towards logic and science, hoping to suppress any "poetic madness" inherited from her father.
+*   Ada struggles with the restrictive societal expectations for women of her time, who are largely confined to domestic roles and discouraged from intellectual pursuits.
+*   She meets the eccentric inventor Charles Babbage and is immediately captivated by his Difference Engine, recognizing its potential beyond mere arithmetic.
+*   Despite initial skepticism from others and the societal pressure to conform, Ada begins to collaborate with Babbage, finding an intellectual equal and a profound purpose in his work.
+
+Act 2: The Visionary's Struggle
+*   Ada delves deeper into Babbage's more ambitious Analytical Engine, recognizing its revolutionary potential to manipulate symbols and information, not just numbers.
+*   She undertakes the translation of Luigi Menabrea's paper on the Analytical Engine, adding her extensive and groundbreaking notes that outline the first algorithm intended for a machine – a method for calculating Bernoulli numbers.
+*   She faces resistance and misunderstanding from her peers and even Babbage himself, who initially struggles to grasp the full, far-reaching scope of her vision for a universal machine capable of more than just calculation.
+*   Personal struggles plague her: recurring health issues, financial difficulties, and the constant pressure to conform to the rigid societal norms for women of her class.
+*   Ada vividly envisions the machine creating music, art, and complex patterns, a concept far ahead of her time, solidifying her unique "poetical science" approach to technology.
+
+Act 3: A Legacy Unveiled
+*   Ada completes her groundbreaking notes, publishing them under her initials to maintain some anonymity, yet her work stands as a profound and revolutionary statement.
+*   Despite her rapidly declining health, she continues to passionately advocate for the Analytical Engine and her visionary ideas about its capabilities.
+*   The world, however, isn't ready for her ideas; the Analytical Engine remains unbuilt during her lifetime, and her extraordinary contributions are largely unacknowledged by her contemporaries.
+*   Her final moments could show her reflecting on her work, confident in the future impact of her "poetical science" and the seeds she has sown for a technological revolution.
+*   An epilogue or montage reveals the eventual recognition of her work centuries later, solidifying her status as the world's first computer programmer and a true visionary whose ideas laid the foundation for the digital age.

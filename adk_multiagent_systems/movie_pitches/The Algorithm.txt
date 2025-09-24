@@ -1,0 +1,18 @@
+Logline: Haunted by her poetic lineage and stifled by Victorian society, a brilliant young mathematician defies expectations to envision a future where machines can compose music and create art, becoming the world's first computer programmer.
+
+Three-Act Plot Outline:
+
+Act 1: The Poet's Daughter and the Calculating Machine
+*   **Introduction to Ada:** Young Ada Lovelace, daughter of the infamous Lord Byron, is raised by her mother, Lady Byron, who pushes her towards logic and mathematics to suppress any "poetic madness." Despite this, Ada possesses a unique blend of analytical rigor and imaginative insight, often feeling misunderstood by her peers and the rigid societal expectations for women in the 19th century.
+*   **A Glimpse of the Future:** Ada's intellectual curiosity leads her to the eccentric inventor Charles Babbage and his revolutionary Analytical Engine. While others see a complex calculator, Ada's "poetical science" allows her to glimpse its true potential – a machine capable of manipulating symbols beyond mere numbers.
+*   **The Spark of Collaboration:** Ada, captivated by Babbage's unbuilt machine, begins a correspondence and friendship with him, seeing in his invention a canvas for her own visionary ideas, much to the skepticism of some in her circle.
+
+Act 2: The Algorithm and the Visionary Notes
+*   **Deepening Engagement:** Ada dedicates herself to understanding and articulating the Analytical Engine's capabilities. She undertakes the translation of Luigi Menabrea's article on the machine, but her ambition extends far beyond a simple translation.
+*   **The First Program:** In her extensive "Notes," Ada doesn't just explain the machine; she creates a detailed algorithm for calculating Bernoulli numbers, widely considered the first computer program. More profoundly, she articulates a vision of the machine's capacity to process any form of information, from music to images, foreseeing the modern computer.
+*   **Challenges and Doubts:** Ada faces intellectual resistance, particularly from those who cannot grasp her abstract concepts, and perhaps even from Babbage himself, who struggles to fully embrace the philosophical depth of her insights. Her health also begins to decline, adding urgency to her work.
+
+Act 3: A Legacy Unseen, A Future Foretold
+*   **Striving for Recognition:** Despite her groundbreaking work, Ada struggles to gain widespread acceptance for her radical ideas. Her "Notes" are published, but their true significance is largely overlooked by her contemporaries, who are not yet ready for such a leap in technological thought.
+*   **Personal Sacrifice and Perseverance:** Ada continues to champion the Analytical Engine and her vision, even as her health deteriorates. She grapples with the frustration of her ideas being ahead of their time and the machine remaining unbuilt, yet she holds firm in her belief in its ultimate impact.
+*   **The Enduring Vision:** Ada's life ends prematurely, but her "Notes" remain. The film concludes with a powerful montage or epilogue, showing the eventual realization of her vision in the modern age – computers manipulating music, art, and complex data, cementing her legacy as the prophet of the digital age and the world's first computer programmer.
